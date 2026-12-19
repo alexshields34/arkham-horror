@@ -1,0 +1,87 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<deck game="a6d114c7-2e2a-4896-ad8c-0330605c90bf">
+  <section name="Investigator" shared="False" />
+  <section name="Special" shared="False" />
+  <section name="Asset" shared="False" />
+  <section name="Event" shared="False" />
+  <section name="Skill" shared="False" />
+  <section name="Weakness" shared="False" />
+  <section name="Sideboard" shared="False" />
+  <section name="Basic Weaknesses" shared="False" />
+  <section name="Agenda" shared="True">
+    <card qty="1" id="21758d6e-82e3-40c2-8d75-892ff041fa4c">Hard Case</card>
+    <card qty="1" id="3fc74e31-1108-4f3e-a399-a963e42aab2d">From Another Dimension</card>
+    <card qty="1" id="bec6fd1c-38a4-4790-b400-b8c137b1b3ed">Running Out of Time</card>
+  </section>
+  <section name="Act" shared="True">
+    <card qty="1" id="0d9d6d57-0e72-4ad9-83ce-fae7511ae8f7">Taking Over the Search</card>
+    <card qty="1" id="a0363338-20e5-444d-b383-1fd733004796">More Than You Bargained For</card>
+    <card qty="1" id="7661c1e2-6942-4f37-b9e9-080ebc176aeb">The Culprit</card>
+  </section>
+  <section name="Encounter" shared="True">
+    <card qty="2" id="60f45874-60a1-4e58-a5df-fb28ae055cad">Bruiser</card>
+    <card qty="3" id="b3b2b52a-312c-437b-aae3-0e967f9c8a4c">Hired Enforcer</card>
+    <card qty="1" id="f45100b8-9c3a-4e50-8280-0dc7e0f317fd">The Cleaner</card>
+    <card qty="3" id="ab9fd245-5a6a-4059-a0e2-09175b4274f5">The Mystery Deepens</card>
+    <card qty="3" id="4703ce92-1c1a-4205-85e6-a681a2e1252f">Back to Square One</card>
+    <card qty="2" id="4dc35117-c6b4-4eb0-bed4-12df7bba4bbb">Heavy Rain</card>
+    <card qty="2" id="f859b7a1-d8f4-492c-b419-bc834c232c17">Drawing Heat</card>
+    <card qty="2" id="ac0dfbeb-8a70-431a-b41b-304c8860c3f2">Approaching Shadow</card>
+    <card qty="2" id="a4d6a236-1601-402a-bbc7-57107a8582af">Over Your Shoulder</card>
+    <card qty="2" id="39fa0e84-975d-4ca0-b601-e1a0ea3d85bf">Disappearing Evidence</card>
+    <card qty="2" id="9cb49b7b-6576-4c9f-9e1b-40a1708a8a2b">Locked Out</card>
+  </section>
+  <section name="Location" shared="True" />
+  <section name="Special" shared="True">
+    <card qty="1" id="7dbd412e-0f0c-44c1-8664-682dd66d58c9">Josephine Husserl</card>
+    <card qty="1" id="72fbf6cb-1aab-4951-ace4-59a2892e44ff">Adele Husserl</card>
+    <card qty="1" id="3e36b66e-3ff9-44b7-ad30-896f750d4d37">Gladys Washington</card>
+    <card qty="1" id="e4ebb09b-4819-4850-9c61-8ce9c6ca0d2b">Charles Tamm</card>
+  </section>
+  <section name="Second Special" shared="True">
+    <card qty="1" id="135929a4-e90c-4001-94ef-0b8198e0580b">Albrecht Husserl</card>
+    <card qty="1" id="abf72e7b-cb5e-415a-afbd-075f84f24003">Elias Husserl Jr.</card>
+    <card qty="1" id="93a2ae6a-d857-4df4-bab2-23695a10c92a">Eugene Peel</card>
+    <card qty="1" id="14f814c9-14b9-45ba-afd8-403b68673d4e">Lina Husserl</card>
+    <card qty="1" id="36a60034-5137-45aa-8f97-2af645d86356">Matilde Correa</card>
+    <card qty="1" id="60c30e87-a1d4-4c63-926c-7daf320ee56e">Vicar Yang</card>
+    <card qty="1" id="dae8e66e-98e4-4786-83dc-74fe4163803d">Albrecht Husserl</card>
+    <card qty="1" id="639db6e7-429d-4dfa-ae21-fe19fc14cb7c">Eugene Peel</card>
+    <card qty="1" id="25d64c27-2440-47e1-95ba-357a84e94139">Lina Husserl</card>
+    <card qty="1" id="0bebc7bb-f9b2-4d42-a34f-0c9bc43f3760">Crooked Cops</card>
+    <card qty="1" id="cf3b8d36-7ff5-445f-90e2-eb20c2b0b58b">Into the Pit</card>
+    <card qty="1" id="5770f89a-b99c-42b0-84f9-083a0654b777">Lina's Nightmare</card>
+    <card qty="1" id="d26a927a-ef47-4afe-bf24-6840799c273e">Mr. Peel's Scheme</card>
+    <card qty="1" id="95b0a893-92b0-4009-bdec-3b66ea35211b">Albrecht's Gamble</card>
+    <card qty="1" id="cfc9d14b-5831-473e-a5cb-44a01b64bfef">Arkham Advertiser</card>
+    <card qty="1" id="330f6a57-65df-4faf-a107-68ff12285386">Train Station</card>
+    <card qty="1" id="86cb1e90-65b9-4c11-9206-abba5b565a53">Tick-Tock Club</card>
+    <card qty="1" id="2f8f556d-b654-4b82-9534-019d834351db">Duterte Funeral Home</card>
+    <card qty="1" id="7ecb55a7-d641-4401-b64f-2a89fb1b73db">Duterte Funeral Home</card>
+    <card qty="1" id="57600175-9ead-4d86-970b-e095d1225f56">Meiger Estate</card>
+    <card qty="1" id="f1cdd459-d659-48d3-bf30-78416c7c062b">Meiger Estate</card>
+    <card qty="1" id="17206cc2-bea6-42d2-bac2-310ee6946567">The Portal</card>
+    <card qty="1" id="00d3aea6-cb53-4ec8-837c-db375f2c3cd4">Ethereal Perch</card>
+    <card qty="1" id="e8ed0b85-32c4-452c-8bd3-c4c1bf0fcc3c">Bone Pit</card>
+    <card qty="1" id="246766bd-7414-468a-9a3b-5591e0bc00c7">Abductor</card>
+    <card qty="3" id="8c886554-a9aa-40df-985b-7920dbd3e462">Ambushing Shadow</card>
+    <card qty="2" id="4c00a98c-0178-42aa-ae65-59034b42bad4">Those Which Grasp</card>
+    <card qty="2" id="870c07b7-d823-46b4-87e7-a57864e519b6">Aethereal Blight</card>
+    <card qty="2" id="df5f6758-3cbe-4f73-ae38-3e91dbc21c59">Lost to the Darkness</card>
+    <card qty="2" id="815365da-d100-403e-aa32-b8956e81fc4e">Hungry Void</card>
+    <card qty="1" id="9658d74d-3b4b-4fd7-b257-4247b01aba7a">Aziza Steer</card>
+  </section>
+  <section name="Chaos Bag" shared="True" />
+  <section name="Setup" shared="True">
+    <card qty="1" id="06b67bf8-fc9e-41e2-9127-8c627edd3b96">Traces to Nowhere</card>
+    <card qty="1" id="26fb4170-3911-420d-8d25-7e95fc07eafd">Steer's Office</card>
+    <card qty="1" id="fef37b17-e13a-4029-a0e9-f7cfc548b6df">Merchant District</card>
+    <card qty="1" id="1291e8bf-ac0b-48e9-acd2-71e8cb256ab1">French Hill</card>
+    <card qty="1" id="787e4d77-32a2-4a0d-992d-76284a8f07c0">South Church</card>
+    <card qty="1" id="52b74970-c590-47ca-b03a-d4c300e6d024">Historical Society</card>
+    <card qty="1" id="b3b2b52a-312c-437b-aae3-0e967f9c8a4c">Hired Enforcer</card>
+    <card qty="1" id="18c8cb97-f558-4c80-873e-1e736c1d5987">Aziza Steer</card>
+  </section>
+  <section name="Temporary Shuffle" shared="True" />
+  <notes><![CDATA[]]></notes>
+</deck>
